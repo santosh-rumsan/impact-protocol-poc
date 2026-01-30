@@ -1,0 +1,28 @@
+{
+  "name": "impact-protocol-poc",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "check-types": "turbo run check-types",
+    "dev:registry": "pnpm --filter registry dev",
+    "dev:sms": "pnpm --filter sms-service dev",
+    "dev:ivr": "pnpm --filter ivr-service dev",
+    "dev:token": "pnpm --filter token-service dev",
+    "dev:app1": "pnpm --filter app-one dev",
+    "dev:app2": "pnpm --filter app-two dev",
+    "dev:demo": "pnpm --filter demo dev",
+    "dev:all": "turbo run dev --parallel"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4",
+    "turbo": "^2.7.6",
+    "typescript": "5.9.2"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
